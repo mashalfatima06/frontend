@@ -1,0 +1,25 @@
+.card {
+  border: 1px solid #f0f0f0;
+  border-radius: 8px;
+}
+
+.table {
+  font-size: 14px;
+}
+
+.table :global(.ant-table-cell) {
+  padding: 12px 16px;
+}
+
+.typeCell {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .table :global(.ant-table-cell) {
+    padding: 8px 12px;
+  }
+}
